@@ -74,8 +74,3 @@ Fue desarrollado siguiendo un curso intensivo, pero el código es completamente 
 - MongoDB (local o en la nube, como Atlas)
 - Git
 
-### Clonar e instalar
-
-```bash
-git clone https://github.com/tu_usuario/tu_repositorio.git
-cd tu_repositorio
